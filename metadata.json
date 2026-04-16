@@ -1,0 +1,6 @@
+{
+  "name": "Mongike Payment Integration",
+  "description": "A full-stack application integrating the Mongike Payment API for mobile money transactions in Tanzania.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
